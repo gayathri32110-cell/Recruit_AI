@@ -1,0 +1,352 @@
+{
+    "FastAPI": {
+        "parents": {
+            "Python": 0.45,
+            "REST API": 0.25
+        },
+        "category": "Backend Framework"
+    },
+
+    "Flask": {
+        "parents": {
+            "Python": 0.40,
+            "REST API": 0.20
+        },
+        "category": "Backend Framework"
+    },
+
+    "Django": {
+        "parents": {
+            "Python": 0.45,
+            "Backend Development": 0.25,
+            "ORM": 0.15
+        },
+        "category": "Backend Framework"
+    },
+
+    "Spring Boot": {
+        "parents": {
+            "Java": 0.50,
+            "Spring": 0.35,
+            "REST API": 0.25
+        },
+        "category": "Backend Framework"
+    },
+
+    "Hibernate": {
+        "parents": {
+            "Java": 0.35,
+            "ORM": 0.25
+        },
+        "category": "ORM"
+    },
+
+    "React": {
+        "parents": {
+            "JavaScript": 0.45,
+            "Frontend": 0.30
+        },
+        "category": "Frontend Framework"
+    },
+
+    "Angular": {
+        "parents": {
+            "TypeScript": 0.50,
+            "JavaScript": 0.35,
+            "Frontend": 0.30
+        },
+        "category": "Frontend Framework"
+    },
+
+    "Vue": {
+        "parents": {
+            "JavaScript": 0.45,
+            "Frontend": 0.30
+        },
+        "category": "Frontend Framework"
+    },
+
+    "Node.js": {
+        "parents": {
+            "JavaScript": 0.45
+        },
+        "category": "Runtime"
+    },
+
+    "Express.js": {
+        "parents": {
+            "Node.js": 0.40,
+            "JavaScript": 0.30,
+            "REST API": 0.20
+        },
+        "category": "Backend Framework"
+    },
+
+    "NestJS": {
+        "parents": {
+            "TypeScript": 0.45,
+            "Node.js": 0.35
+        },
+        "category": "Backend Framework"
+    },
+
+    "ASP.NET Core": {
+        "parents": {
+            "C#": 0.50,
+            ".NET": 0.35,
+            "REST API": 0.20
+        },
+        "category": "Backend Framework"
+    },
+
+    "Entity Framework": {
+        "parents": {
+            "C#": 0.35,
+            ".NET": 0.30
+        },
+        "category": "ORM"
+    },
+
+    "MySQL": {
+        "parents": {
+            "SQL": 0.45,
+            "Relational Database": 0.30
+        },
+        "category": "Database"
+    },
+
+    "PostgreSQL": {
+        "parents": {
+            "SQL": 0.45,
+            "Relational Database": 0.30
+        },
+        "category": "Database"
+    },
+
+    "Oracle": {
+        "parents": {
+            "SQL": 0.45,
+            "Relational Database": 0.30
+        },
+        "category": "Database"
+    },
+
+    "MongoDB": {
+        "parents": {
+            "NoSQL": 0.45,
+            "Database": 0.30
+        },
+        "category": "Database"
+    },
+
+    "Redis": {
+        "parents": {
+            "Caching": 0.40,
+            "NoSQL": 0.30
+        },
+        "category": "Database"
+    },
+
+    "EC2": {
+        "parents": {
+            "AWS": 0.50,
+            "Cloud Computing": 0.20
+        },
+        "category": "AWS Service"
+    },
+
+    "Lambda": {
+        "parents": {
+            "AWS": 0.50,
+            "Serverless": 0.40
+        },
+        "category": "AWS Service"
+    },
+
+    "S3": {
+        "parents": {
+            "AWS": 0.45,
+            "Cloud Storage": 0.30
+        },
+        "category": "AWS Service"
+    },
+
+    "IAM": {
+        "parents": {
+            "AWS": 0.45,
+            "Cloud Security": 0.30
+        },
+        "category": "AWS Service"
+    },
+
+    "CloudWatch": {
+        "parents": {
+            "AWS": 0.40,
+            "Monitoring": 0.35
+        },
+        "category": "AWS Service"
+    },
+
+    "AKS": {
+        "parents": {
+            "Azure": 0.35,
+            "Kubernetes": 0.45
+        },
+        "category": "Azure Service"
+    },
+
+    "Azure Functions": {
+        "parents": {
+            "Azure": 0.45,
+            "Serverless": 0.35
+        },
+        "category": "Azure Service"
+    },
+
+    "Azure DevOps": {
+        "parents": {
+            "Azure": 0.35,
+            "CI/CD": 0.35
+        },
+        "category": "Azure Service"
+    },
+
+    "GKE": {
+        "parents": {
+            "Google Cloud": 0.35,
+            "Kubernetes": 0.45
+        },
+        "category": "Google Cloud Service"
+    },
+
+    "Docker": {
+        "parents": {
+            "Containers": 0.50
+        },
+        "category": "Containerization"
+    },
+
+    "Docker Compose": {
+        "parents": {
+            "Docker": 0.35
+        },
+        "category": "Containerization"
+    },
+
+    "Kubernetes": {
+        "parents": {
+            "Containers": 0.40,
+            "Container Orchestration": 0.50
+        },
+        "category": "Container Orchestration"
+    },
+
+    "Terraform": {
+        "parents": {
+            "Infrastructure as Code": 0.50,
+            "DevOps": 0.25
+        },
+        "category": "IaC"
+    },
+
+    "Ansible": {
+        "parents": {
+            "Infrastructure as Code": 0.40,
+            "DevOps": 0.30
+        },
+        "category": "IaC"
+    },
+
+    "Jenkins": {
+        "parents": {
+            "CI/CD": 0.45,
+            "DevOps": 0.25
+        },
+        "category": "CI/CD"
+    },
+
+    "GitHub Actions": {
+        "parents": {
+            "CI/CD": 0.45,
+            "DevOps": 0.25
+        },
+        "category": "CI/CD"
+    },
+
+    "Prometheus": {
+        "parents": {
+            "Monitoring": 0.45
+        },
+        "category": "Monitoring"
+    },
+
+    "Grafana": {
+        "parents": {
+            "Monitoring": 0.45
+        },
+        "category": "Monitoring"
+    },
+
+    "ELK Stack": {
+        "parents": {
+            "Monitoring": 0.40,
+            "Logging": 0.35
+        },
+        "category": "Monitoring"
+    },
+
+    "TensorFlow": {
+        "parents": {
+            "Python": 0.35,
+            "Machine Learning": 0.50
+        },
+        "category": "Machine Learning"
+    },
+
+    "PyTorch": {
+        "parents": {
+            "Python": 0.35,
+            "Machine Learning": 0.50
+        },
+        "category": "Machine Learning"
+    },
+
+    "Scikit-learn": {
+        "parents": {
+            "Python": 0.35,
+            "Machine Learning": 0.45
+        },
+        "category": "Machine Learning"
+    },
+
+    "YOLO": {
+        "parents": {
+            "Computer Vision": 0.50
+        },
+        "category": "Computer Vision"
+    },
+
+    "OpenCV": {
+        "parents": {
+            "Computer Vision": 0.45,
+            "Python": 0.30
+        },
+        "category": "Computer Vision"
+    },
+
+    "Power BI": {
+        "parents": {
+            "Business Intelligence": 0.50,
+            "Data Visualization": 0.35
+        },
+        "category": "Business Intelligence"
+    },
+
+    "Tableau": {
+        "parents": {
+            "Business Intelligence": 0.50,
+            "Data Visualization": 0.35
+        },
+        "category": "Business Intelligence"
+    }
+}

@@ -1,0 +1,12 @@
+pymupdf
+phidata
+groq
+google-generativeai
+openai
+python-dotenv
+FastAPI
+uvicorn
+python-multipart
+sentence-transformers 
+scikit-learn
+twilio

@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f8fafc;
+    font-family:Segoe UI,sans-serif;
+    color:#1e293b;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.robot{
+    font-size:70px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-top:10px;
+}
+
+.hero p{
+    color:#64748b;
+    margin-top:10px;
+}
+
+.card,
+.activity-card,
+.result-card{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+    margin-bottom:25px;
+}
+
+.upload-box{
+    margin-top:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+    padding:12px;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+}
+
+button:hover{
+    opacity:.9;
+}
+
+#loaderArea{
+    margin-top:15px;
+    color:#2563eb;
+    font-weight:600;
+}
+
+.top-row{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.score-box{
+    text-align:center;
+}
+
+#scoreCircle{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:8px solid #10b981;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    font-weight:bold;
+    color:#10b981;
+}
+
+#status{
+    margin-top:10px;
+    display:inline-block;
+    padding:8px 15px;
+    background:#dcfce7;
+    color:#166534;
+    border-radius:20px;
+    font-weight:600;
+}
+
+.metrics{
+    display:grid;
+    grid-template-columns:
+    repeat(5,1fr);
+    gap:15px;
+    margin-top:25px;
+}
+
+.metric{
+    background:#f8fafc;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.metric h4{
+    color:#64748b;
+    margin-bottom:10px;
+}
+
+.metric p{
+    font-size:24px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+.summary-card{
+    margin-top:25px;
+    background:#f8fafc;
+    padding:20px;
+    border-radius:12px;
+}
+
+.summary-card h3{
+    margin-bottom:10px;
+}

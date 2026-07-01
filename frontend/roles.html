@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Roles</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <h2>🤖 RecruitAI</h2>
+
+        <ul>
+
+            <li  class="active" onclick="location.href='index.html'">
+                Dashboard
+            </li>
+
+            <li class="active" onclick="location.href='roles.html'">
+                Roles
+            </li>
+
+            <li  class="active" onclick="location.href='rankings.html'">
+Rankings
+</li>      
+            <li  class="active" onclick="location.href='candidates.html'">
+Candidates
+</li> 
+            <li  class="active" onclick="location.href='analytics.html'">
+Analytics
+</li>
+
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <div class="header">
+
+            <h1>
+                Roles Management
+            </h1>
+
+            <p>
+                Create and manage recruitment roles
+            </p>
+
+        </div>
+
+        <div class="section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Role..."
+            >
+
+            <button onclick="searchRoles()">
+                Search
+            </button>
+
+        </div>
+
+        <div class="section">
+
+            <input
+                type="text"
+                id="roleName"
+                placeholder="Enter Role Name"
+            >
+
+            <button onclick="createRole()">
+                Create Role
+            </button>
+
+        </div>
+
+        <div class="section">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>#</th>
+
+                        <th>Role Name</th>
+
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="rolesTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/roles.js"></script>
+
+</body>
+
+</html>

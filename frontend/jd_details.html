@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        JD Details
+    </title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <h2>
+            🤖 RecruitAI
+        </h2>
+
+        <ul>
+
+            <li class="active" onclick="location.href='index.html'">Dashboard</li>
+            <li class="active" onclick="location.href='roles.html'">Roles</li>
+            <li class="active" onclick="location.href='rankings.html'">Rankings</li>
+            <li class="active" onclick="location.href='candidates.html'">Candidates</li>
+            <li class="active" onclick="location.href='analytics.html'">Analytics</li>
+
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <div class="header">
+
+            <h1 id="jobTitle">
+                Loading...
+            </h1>
+
+            <p id="candidateCount">
+                Candidates : 0
+            </p>
+
+        </div>
+
+        <div class="section">
+
+            <h2>
+                Upload Resumes
+            </h2>
+
+            <input
+                type="file"
+                id="resumeFiles"
+                accept=".pdf"
+                multiple
+            >
+
+            <button
+                onclick="uploadResumes()"
+            >
+                Upload Resumes
+            </button>
+
+        </div>
+
+        <div class="section">
+
+            <h2>
+                ATS Analysis
+            </h2>
+
+            <button
+                onclick="analyzeCandidates()"
+            >
+                Analyze Candidates
+            </button>
+
+        </div>
+
+        <div class="section">
+
+            <h2>
+                🤖 Agent Activity
+            </h2>
+
+            <div id="agentActivity">
+
+                Waiting for analysis...
+
+            </div>
+
+        </div>
+
+        <div class="section">
+
+            <h2>
+                Candidates
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>#</th>
+
+                        <th>Name</th>
+
+                        <th>Email</th>
+
+                        <th>ATS Score</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="candidateTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/jd_details.js"></script>
+
+</body>
+
+</html>

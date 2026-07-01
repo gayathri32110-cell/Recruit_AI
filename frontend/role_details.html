@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Role Details</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <h2>🤖 RecruitAI</h2>
+
+        <ul>
+            <li class="active" onclick="location.href='index.html'">Dashboard</li>
+            <li class="active" onclick="location.href='roles.html'">Roles</li>
+            <li class="active" onclick="location.href='rankings.html'">Rankings</li>
+            <li class="active" onclick="location.href='candidates.html'">Candidates</li>
+            <li class="active" onclick="location.href='analytics.html'">Analytics</li>
+        </ul>
+
+    </aside>
+
+    <main class="content">
+
+        <div class="header">
+
+            <h1 id="roleName">
+                Loading...
+            </h1>
+
+            <p id="jdCount">
+                Total JDs : 0
+            </p>
+
+        </div>
+
+        <div class="section">
+
+            <div class="card">
+
+                <h3>
+                    Role Summary
+                </h3>
+
+                <p id="summaryRole">
+                    Role : -
+                </p>
+
+                <p id="summaryJDs">
+                    Total JDs : 0
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="section">
+
+            <h2>
+                Upload New JD
+            </h2>
+
+            <input
+                type="file"
+                id="jdFile"
+                accept=".pdf"
+            >
+
+            <button
+                onclick="uploadJD()"
+            >
+                Upload JD
+            </button>
+
+        </div>
+
+        <div class="section">
+
+            <h2>
+                Job Descriptions
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>#</th>
+
+                        <th>JD Title</th>
+
+                        <th>Created</th>
+
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="jdTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/role_details.js"></script>
+
+</body>
+
+</html>

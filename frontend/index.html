@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>RecruitAI ATS</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+    <h2>🤖 RecruitAI</h2>
+
+    <ul>
+
+        <li class="active"
+            onclick="location.href='index.html'">
+
+            Dashboard
+
+        </li>
+
+        <li class="active"
+            onclick="location.href='roles.html'">
+
+            Roles
+
+        </li>
+
+        <li class="active"
+            onclick="location.href='rankings.html'">
+
+            Rankings
+
+        </li>
+
+        <li class="active"
+            onclick="location.href='candidates.html'">
+
+            Candidates
+
+        </li>
+
+        <li class="active"
+            onclick="location.href='analytics.html'">
+
+            Analytics
+
+        </li>
+
+    </ul>
+
+</aside>
+    <main class="content">
+
+        <div class="header">
+
+            <h1>
+                ATS Dashboard
+            </h1>
+
+            <p>
+                AI Powered Recruitment Platform
+            </p>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Roles</h3>
+                <h2 id="rolesCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total JDs</h3>
+                <h2 id="jdsCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Candidates</h3>
+                <h2 id="candidateCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Qualified</h3>
+                <h2 id="qualifiedCount">0</h2>
+            </div>
+
+        </div>
+
+        <div class="actions">
+
+    <button
+    onclick="location.href='roles.html'">
+
+        ➕ Create Role
+
+    </button>
+
+    <button
+    onclick="location.href='roles.html'">
+
+        📄 Manage Job Descriptions
+
+    </button>
+
+    <button
+    onclick="location.href='candidates.html'">
+
+        👥 View Candidates
+
+    </button>
+
+    <button
+    onclick="location.href='rankings.html'">
+
+        🏆 Rankings
+
+    </button>
+
+</div>
+
+        <div class="section">
+
+            <h2>
+                Recent Roles
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Role Name</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="rolesTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

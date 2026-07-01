@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RecruitAI - Candidates</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+<h2>🤖 RecruitAI</h2>
+<ul>
+<li class="active" onclick="location.href='index.html'">Dashboard</li>
+<li class="active" onclick="location.href='roles.html'">Roles</li>
+<li class="active" onclick="location.href='rankings.html'">Rankings</li>
+<li class="active" onclick="location.href='candidates.html'">Candidates</li>
+<li class="active" onclick="location.href='analytics.html'">Analytics</li>
+</ul>
+</aside>
+
+<main class="content">
+<div class="header">
+<h1>Candidates</h1>
+<p>View all candidates for the selected Job Description.</p>
+</div>
+
+<div class="section">
+<div class="filters">
+<div>
+<label>Select Role</label>
+<select id="roleSelect"><option value="">Select Role</option></select>
+</div>
+<div>
+<label>Select Job Description</label>
+<select id="jobSelect"><option value="">Select Job Description</option></select>
+</div>
+<div class="filter-btn">
+<button onclick="loadCandidates()">Load Candidates</button>
+</div>
+</div>
+</div>
+
+<div class="cards">
+<div class="card"><h3>Job Title</h3><h2 id="jobTitle">-</h2></div>
+<div class="card"><h3>Total Candidates</h3><h2 id="candidateCount">0</h2></div>
+<div class="card"><h3>Qualified</h3><h2 id="qualifiedCount">0</h2></div>
+<div class="card"><h3>Review</h3><h2 id="reviewCount">0</h2></div>
+<div class="card"><h3>Rejected</h3><h2 id="rejectedCount">0</h2></div>
+</div>
+
+<div class="section">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+<h2>Candidate List</h2>
+<input id="searchInput" type="text" placeholder="Search candidate..." style="width:320px;padding:10px;border:1px solid #cbd5e1;border-radius:10px;">
+</div>
+
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>ATS Score</th>
+<th>Status</th>
+<th>Analytics</th>
+</tr>
+</thead>
+<tbody id="candidateTable">
+<tr><td colspan="5" style="text-align:center;">📋 Select a Role and Job Description to view candidates.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+</div>
+<script src="js/candidates.js"></script>
+</body>
+</html>
