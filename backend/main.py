@@ -16,6 +16,7 @@ from database import *
 from normalizer import *
 from hierarchy import *
 from semantic import *
+from email_service import *
 
 class RoleRequest(
     BaseModel
@@ -876,6 +877,27 @@ def analyze_jd(job_id: int):
 
         status = candidate_status(final_score)
 
+        if status == "QUALIFIED":
+            try:
+                send_email(resume_json["email"], candidate_name, job[1], final_score)
+            except Exception as e:
+                print(f"Failed to send email to {candidate_name}:{e}")
+
+            try:
+                sid = send_whatsapp(
+                    resume_json.get("phone"),
+                    candidate_name,
+                    job[1],
+                    final_score
+                )
+                agent_logs.append(
+                    f"📱 WhatsApp Notification Sent ({sid})"
+                )
+            except Exception as e:
+                agent_logs.append(
+                    f"❌ WhatsApp Error: {str(e)}"
+                )
+
         summary = generate_summary(
     candidate_name,
     [item["jd_item"] for item in matched_required_skills],
@@ -980,6 +1002,45 @@ def analyze_jd(job_id: int):
         "job_title": job[1],
         "total_candidates": len(results),
         "results": results,
-        "agent_logs": agent_logs
+        "agent_logs": agent_logs,
+        "test":"Backend updated"
     }
+
+@app.get("/test-email")
+def test_email():
+
+    send_email(
+
+        "gayathri32110@gmail.com",
+
+        "Gayathri",
+
+        "Cloud Engineer",
+
+        95
+
+    )
+
+    return {
+
+        "message":"Email Sent Successfully"
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

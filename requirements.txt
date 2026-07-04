@@ -10,3 +10,5 @@ python-multipart
 sentence-transformers 
 scikit-learn
 twilio
+mysql-connector-python
+torch
